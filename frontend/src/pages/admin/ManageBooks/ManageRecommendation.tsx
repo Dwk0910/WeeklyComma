@@ -360,7 +360,7 @@ export default function ManageRecommendation() {
                         {!exclude && !searchErrors.registered && (
                             <>
                                 <div className="w-full text-[0.9rem] font-suite pl-2 mt-3">
-                                    등록된 자료{searchResults_l.length > 0 ? "" : "이 없습니다"}
+                                    등록된 자료{searchResults_l.length > 0 ? "" : "가 없습니다"}
                                 </div>
                                 {renderSearchResults(searchResults_l)}
                             </>
